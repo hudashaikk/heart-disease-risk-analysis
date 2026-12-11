@@ -32,13 +32,6 @@ An end-to-end data science project that predicts the probability of heart diseas
 
 Evaluated on a held-out test set (20% of the data, stratified).
 
-<!-- Replace this table with the output of the command in "Generate the results table" below -->
-
-| Model | CV ROC-AUC | Accuracy | Precision | Recall | F1 | ROC-AUC |
-|---|---|---|---|---|---|---|
-| Logistic Regression | _fill in_ | _fill in_ | _fill in_ | _fill in_ | _fill in_ | _fill in_ |
-| Random Forest | _fill in_ | _fill in_ | _fill in_ | _fill in_ | _fill in_ | _fill in_ |
-
 Recall is the metric that matters most for screening, because missing a patient with the disease costs more than a false alarm. The model used in the web app was chosen on test-set ROC-AUC.
 
 With roughly 300 patients, the test set holds only about 60 people, so these figures are indicative rather than precise.
