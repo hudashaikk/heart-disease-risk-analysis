@@ -150,5 +150,5 @@ Feature coding follows the Kaggle version of the file (for example `cp` is 0 to 
 
 ## Author
 
-**YOUR NAME**
+**NOOR UL HUDA**
 [GitHub](https://github.com/hudashaikk) · [LinkedIn](https://www.linkedin.com/in/huda-shaikk2525)
